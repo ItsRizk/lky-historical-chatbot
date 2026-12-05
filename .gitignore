@@ -1,0 +1,47 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Langflow local files
+.langflow/
+langflow.db
+
+# Vector database
+vector_db/
+*.faiss
+*.index
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Model files
+*.gguf
+*.bin
+*.safetensors
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

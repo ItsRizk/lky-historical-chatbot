@@ -1,0 +1,10 @@
+
+langflow
+requests
+beautifulsoup4
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+pypdf
+python-dotenv
